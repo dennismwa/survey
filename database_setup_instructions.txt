@@ -1,0 +1,61 @@
+DATABASE SETUP INSTRUCTIONS
+===========================
+
+Since you're on shared hosting, you cannot create databases. Follow these steps:
+
+STEP 1: Open phpMyAdmin
+- Log into your hosting control panel
+- Find and open phpMyAdmin
+
+STEP 2: Select Your Database
+- In the left sidebar, click on: vxjtgclw_nairobi_survey
+- Make sure this database is selected (it will be highlighted)
+
+STEP 3: Run the SQL File
+- Click on the "SQL" tab at the top
+- Open the file: database_multi_questionnaire.sql
+- Copy the ENTIRE contents
+- Paste into the SQL text area in phpMyAdmin
+- Click "Go" or press Ctrl+Enter
+
+STEP 4: Handle Errors
+- If you see errors like "Duplicate column name", that's OK!
+- It means the column already exists, which is fine
+- Just continue - the script uses INSERT IGNORE and CREATE IF NOT EXISTS
+- The important thing is that all columns are created
+
+STEP 5: Verify Setup
+- After running, check that these tables exist:
+  * questionnaire_types
+  * survey_responses (with new columns)
+  * admin_users
+
+STEP 6: Test
+- Try accessing your survey form
+- Try logging into the admin panel
+- If everything works, you're done!
+
+ALTERNATIVE: Run Section by Section
+------------------------------------
+If you get too many errors, you can run each section separately:
+
+1. Run SECTION 1 (questionnaire_types table)
+2. Run each ALTER statement in SECTION 2 one at a time
+3. Run SECTION 3 (indexes)
+4. Run SECTION 4 (admin_users)
+
+This way, if one column already exists, you can skip that ALTER statement.
+
+TROUBLESHOOTING
+---------------
+- Error: "Access denied" - Make sure you selected the correct database first
+- Error: "Table doesn't exist" - Run SECTION 1 first to create questionnaire_types
+- Error: "Duplicate column" - That column already exists, skip it
+- Error: "JSON not supported" - Your MySQL version is too old (need 5.7+)
+  Solution: Change JSON to TEXT and update submit_survey.php to use TEXT instead
+
+Need help? Check that:
+1. Database name is correct: vxjtgclw_nairobi_survey
+2. You're logged into phpMyAdmin
+3. You selected the database before running SQL
+

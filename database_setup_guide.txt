@@ -1,0 +1,102 @@
+COMPLETE DATABASE SETUP GUIDE
+==============================
+
+This guide will help you set up a fresh database for the multi-questionnaire survey system.
+
+IMPORTANT WARNING:
+------------------
+The database_complete_fresh.sql file will DELETE ALL EXISTING DATA
+and recreate everything from scratch. Make sure you have backups if needed!
+
+STEP-BY-STEP INSTRUCTIONS:
+--------------------------
+
+1. OPEN PHPMYADMIN
+   - Log into your hosting control panel
+   - Find and open phpMyAdmin
+
+2. SELECT YOUR DATABASE
+   - In the left sidebar, click on: vxjtgclw_nairobi_survey
+   - Make sure this database is selected (highlighted)
+
+3. RUN THE SQL FILE
+   - Click on the "SQL" tab at the top of phpMyAdmin
+   - Open the file: database_complete_fresh.sql
+   - Copy the ENTIRE contents (Ctrl+A, Ctrl+C)
+   - Paste into the SQL text area in phpMyAdmin (Ctrl+V)
+   - Click "Go" button or press Ctrl+Enter
+
+4. VERIFY SETUP
+   - You should see "Success" messages
+   - Check that 3 tables were created:
+     * questionnaire_types
+     * survey_responses
+     * admin_users
+
+5. TEST THE SYSTEM
+   - Try logging into admin panel:
+     Username: admin
+     Password: admin123
+   - Try accessing the survey form
+   - Submit a test response
+
+WHAT GETS CREATED:
+-----------------
+
+✓ questionnaire_types table
+  - Stores the 4 questionnaire types (Drivers, Pedestrians, Vendors, Government Officials)
+
+✓ survey_responses table
+  - Main table for storing all survey responses
+  - Supports multiple questionnaire types
+  - Stores questionnaire-specific data in JSON format
+  - Includes all legacy fields for backward compatibility
+
+✓ admin_users table
+  - Stores admin login credentials
+  - Default admin user created automatically
+
+DEFAULT CREDENTIALS:
+------------------
+Username: admin
+Password: admin123
+
+⚠️ CHANGE THE PASSWORD AFTER FIRST LOGIN!
+
+TROUBLESHOOTING:
+---------------
+
+Problem: "Access denied" error
+Solution: Make sure you selected the correct database first
+
+Problem: "Table already exists" error
+Solution: The DROP TABLE statements should handle this, but if you still get errors,
+          manually delete the tables first, then run the script again
+
+Problem: "JSON not supported" error
+Solution: Your MySQL version is too old (need 5.7+). The script will still work,
+          but questionnaire_data will need to be TEXT instead of JSON.
+          Contact me if you need a version without JSON.
+
+Problem: Admin login doesn't work
+Solution: 
+  1. Run fix_admin_user.sql to recreate the admin user
+  2. Check admin/test_login.php for diagnostics
+  3. Make sure you're using username: admin, password: admin123
+
+VERIFICATION:
+-------------
+After running the SQL, you can verify everything worked by running:
+
+check_tables_only.sql - Quick check if tables exist
+check_database_simple.sql - Detailed verification
+
+SUPPORT:
+-------
+If you encounter any issues:
+1. Check the error message in phpMyAdmin
+2. Run the verification scripts
+3. Check admin/test_login.php for login issues
+
+Good luck! 🚀
+

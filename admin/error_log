@@ -1,0 +1,74 @@
+[27-Aug-2025 23:31:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'your_username'@'localhost' (using password: YES) in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php:21
+Stack trace:
+#0 /home/vxjtgclw/survey.zuri.co.ke/admin/login.php(21): mysqli->__construct('localhost', 'your_username', Object(SensitiveParameterValue), 'nairobi_survey')
+#1 {main}
+  thrown in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php on line 21
+[27-Aug-2025 23:36:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'your_username'@'localhost' (using password: YES) in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php:21
+Stack trace:
+#0 /home/vxjtgclw/survey.zuri.co.ke/admin/login.php(21): mysqli->__construct('localhost', 'your_username', Object(SensitiveParameterValue), 'nairobi_survey')
+#1 {main}
+  thrown in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php on line 21
+[27-Aug-2025 23:36:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'your_username'@'localhost' (using password: YES) in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php:21
+Stack trace:
+#0 /home/vxjtgclw/survey.zuri.co.ke/admin/login.php(21): mysqli->__construct('localhost', 'your_username', Object(SensitiveParameterValue), 'nairobi_survey')
+#1 {main}
+  thrown in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php on line 21
+[27-Aug-2025 23:50:53 UTC] PHP Warning:  Undefined variable $db_username in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php on line 21
+[27-Aug-2025 23:50:53 UTC] PHP Warning:  Undefined variable $db_password in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php on line 21
+[27-Aug-2025 23:50:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php:21
+Stack trace:
+#0 /home/vxjtgclw/survey.zuri.co.ke/admin/login.php(21): mysqli->__construct('localhost', NULL, Object(SensitiveParameterValue), 'vxjtgclw_nairob...')
+#1 {main}
+  thrown in /home/vxjtgclw/survey.zuri.co.ke/admin/login.php on line 21
+[27-Aug-2025 23:54:12 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/vxjtgclw/survey.zuri.co.ke/admin/dashboard.php on line 3
+[27-Aug-2025 23:54:12 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vxjtgclw/survey.zuri.co.ke/admin/dashboard.php:1) in /home/vxjtgclw/survey.zuri.co.ke/admin/dashboard.php on line 6
+[27-Aug-2025 23:56:34 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/vxjtgclw/survey.zuri.co.ke/admin/view_responses.php on line 3
+[27-Aug-2025 23:56:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vxjtgclw/survey.zuri.co.ke/admin/view_responses.php:1) in /home/vxjtgclw/survey.zuri.co.ke/admin/view_responses.php on line 6
+[28-Aug-2025 00:03:37 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/vxjtgclw/survey.zuri.co.ke/admin/edit_response.php on line 3
+[28-Aug-2025 00:03:37 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vxjtgclw/survey.zuri.co.ke/admin/edit_response.php:1) in /home/vxjtgclw/survey.zuri.co.ke/admin/edit_response.php on line 6
+[28-Aug-2025 00:04:41 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/vxjtgclw/survey.zuri.co.ke/admin/edit_response.php on line 3
+[28-Aug-2025 00:04:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vxjtgclw/survey.zuri.co.ke/admin/edit_response.php:1) in /home/vxjtgclw/survey.zuri.co.ke/admin/edit_response.php on line 6
+[28-Aug-2025 02:40:51 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 3
+[28-Aug-2025 02:40:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php:1) in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 6
+[28-Aug-2025 08:53:48 UTC] PHP Parse error:  syntax error, unexpected token "%", expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 432
+[28-Aug-2025 08:54:16 UTC] PHP Parse error:  syntax error, unexpected token "%", expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 432
+[28-Aug-2025 11:42:11 UTC] PHP Parse error:  syntax error, unexpected token "%", expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 416
+[28-Aug-2025 11:42:19 UTC] PHP Parse error:  syntax error, unexpected token "%", expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 416
+[28-Aug-2025 11:42:39 UTC] PHP Parse error:  syntax error, unexpected token "%", expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 416
+[01-Sep-2025 06:44:09 UTC] PHP Parse error:  syntax error, unexpected token "%", expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 416
+[01-Sep-2025 06:44:16 UTC] PHP Parse error:  syntax error, unexpected token "%", expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 416
+[02-Sep-2025 07:56:08 UTC] PHP Parse error:  syntax error, unexpected token "%", expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 416
+[02-Sep-2025 11:53:05 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php:216
+Stack trace:
+#0 /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php(216): mysqli->close()
+#1 {main}
+  thrown in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 216
+[03-Sep-2025 03:55:19 UTC] PHP Warning:  Undefined variable $transport_modes in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 869
+[03-Sep-2025 03:55:19 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 869
+[03-Sep-2025 03:55:24 UTC] PHP Warning:  Undefined variable $transport_modes in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 869
+[03-Sep-2025 03:55:24 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 869
+[03-Sep-2025 03:55:35 UTC] PHP Warning:  Undefined variable $transport_modes in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 869
+[03-Sep-2025 03:55:35 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 869
+[03-Sep-2025 04:15:31 UTC] PHP Warning:  Array to string conversion in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 2276
+[03-Sep-2025 04:15:31 UTC] PHP Warning:  Array to string conversion in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 2276
+[03-Sep-2025 04:15:31 UTC] PHP Warning:  Array to string conversion in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 2276
+[03-Sep-2025 04:15:31 UTC] PHP Warning:  Array to string conversion in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 2276
+[03-Sep-2025 04:15:38 UTC] PHP Warning:  Array to string conversion in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 2276
+[03-Sep-2025 04:15:38 UTC] PHP Warning:  Array to string conversion in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 2276
+[03-Sep-2025 04:15:38 UTC] PHP Warning:  Array to string conversion in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 2276
+[03-Sep-2025 04:15:38 UTC] PHP Warning:  Array to string conversion in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 2276
+[03-Sep-2025 04:16:00 UTC] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 882
+[03-Sep-2025 04:16:04 UTC] PHP Parse error:  syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in /home/vxjtgclw/survey.zuri.co.ke/admin/generate_report.php on line 882
+[13-Feb-2026 08:16:37 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[13-Feb-2026 08:16:39 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[13-Feb-2026 08:16:45 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[17-Feb-2026 08:11:43 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[17-Feb-2026 08:11:48 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[17-Feb-2026 08:11:51 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[18-Feb-2026 06:41:56 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[18-Feb-2026 06:42:00 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[18-Feb-2026 06:42:02 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[18-Feb-2026 06:42:44 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[18-Feb-2026 06:42:54 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[18-Feb-2026 06:43:03 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
+[18-Feb-2026 07:00:26 UTC] PHP Parse error:  syntax error, unexpected token "endif", expecting end of file in /home/vxjtgclw/survey.zuri.co.ke/admin/view_response.php on line 214
